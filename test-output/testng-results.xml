@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-27T11:50:28 IST" name="Default suite" finished-at="2025-12-27T11:50:31 IST" duration-ms="2687">
+    <groups>
+    </groups>
+    <test started-at="2025-12-27T11:50:28 IST" name="Default test" finished-at="2025-12-27T11:50:31 IST" duration-ms="2687">
+      <class name="tests.HomePageTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.HomePageTest@6a400542]" started-at="2025-12-27T11:50:28 IST" name="setup" finished-at="2025-12-27T11:50:31 IST" duration-ms="2620" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="HomePageTest()[pri:0, instance:tests.HomePageTest@6a400542]" started-at="2025-12-27T11:50:31 IST" name="HomePageTest" finished-at="2025-12-27T11:50:31 IST" duration-ms="32" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- HomePageTest -->
+      </class> <!-- tests.HomePageTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
